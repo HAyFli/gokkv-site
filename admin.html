@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Панель Главного Администратора — ГУЗ «ГОККВД»</title>
+<meta name="description" content="Панель Главного Администратора ГУЗ «ГОККВД»: обращения, новости, прейскурант, специалисты, документы, администраторы, аудит и настройки.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/css/site.css?v=20261209-3">
+<link rel="stylesheet" href="assets/css/portal.css?v=20261209-3">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5 9 3l1.6 4.2-2 1.4a13 13 0 0 0 6.8 6.8l1.4-2L21 15l-.5 2.4A2.5 2.5 0 0 1 18 19.5C10.5 19.5 4.5 13.5 4.5 6a2.5 2.5 0 0 1 2.1-2.5Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 16.5h2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.7-3.4 7.8-8 9.5-4.6-1.7-8-4.8-8-9.5V6l8-3Z"/><path d="m8.7 12 2.1 2.1 4.5-4.5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+<symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 3.5S6 10 6 14a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5Z"/><path d="M9.5 14.5a2.7 2.7 0 0 0 2.5 2.7"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3Z"/><path d="m18.5 14 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></symbol>
+<symbol id="i-microscope" viewBox="0 0 24 24"><path d="M9 4h4l1.5 7H7.5L9 4Z"/><path d="M11 11v3M7 14h8M6 20h12M9 17h5a4 4 0 0 0 4-4"/></symbol>
+<symbol id="i-document" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 21 20H3L12 3.5Z"/><path d="M12 9v4.5M12 17h.01"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.8 12S6.4 5.8 12 5.8 21.2 12 21.2 12 17.6 18.2 12 18.2 2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H19v16H6.5A2.5 2.5 0 0 1 4 17.5v-11Z"/><path d="M4 8h15M15.5 12.5h.01"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20 8.8c0 5-8 10.7-8 10.7S4 13.8 4 8.8A4.3 4.3 0 0 1 12 6a4.3 4.3 0 0 1 8 2.8Z"/></symbol>
+<symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4.5 12 2.5-6h4.5"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V4h10v17M15 9h4v12M3 21h18"/><path d="M8 8h2M8 12h2M8 16h2M12 8h.01M12 12h.01M12 16h.01"/></symbol>
+<symbol id="i-accessibility" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v5M12 14l-3 6M12 14l3 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 3.5 3.5L16 13l4 4"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="official-bar" role="region" aria-label="Официальные государственные ресурсы">
+<div class="container official-bar-inner">
+<div class="official-symbols">
+<img class="official-emblem" src="assets/img/logo_rb_7f197f58.png" alt="Государственный герб Республики Беларусь" width="38" height="38">
+<img class="official-flag" src="assets/img/flagi_604c1a82.png" alt="Государственный флаг Республики Беларусь" width="38" height="30">
+<span class="official-text"><strong>Республика Беларусь</strong><span>Официальный сайт государственного учреждения здравоохранения</span></span>
+</div>
+<nav class="official-links" aria-label="Официальные интернет-ресурсы">
+<a href="https://president.gov.by/" target="_blank" rel="noopener">Портал Президента</a>
+<a href="https://minzdrav.gov.by/" target="_blank" rel="noopener">Минздрав</a>
+<a href="https://grodno-region.by/" target="_blank" rel="noopener">Гродненский облисполком</a>
+<a href="https://pravo.by/" target="_blank" rel="noopener">pravo.by</a>
+<a class="official-rating" href="https://quality.gov.by/" target="_blank" rel="noopener">Портал рейтинговой оценки</a>
+</nav>
+</div></div>
+
+<div class="topbar"><div class="container topbar-inner">
+<p class="topbar-gov"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><span>Государственное учреждение здравоохранения · <span class="span-full">Гродно</span></span></p>
+<div class="topbar-nav">
+<span class="topbar-item topbar-hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Пн–Пт 08:00–20:00</span></span>
+<a class="topbar-item" href="tel:+375152550902" aria-label="Позвонить в регистратуру: 8 (0152) 55-09-02"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span class="topbar-phone-text">8 (0152) 55-09-02</span></a>
+<a class="topbar-item" href="zapis.html" aria-label="Запись на приём"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><span>Запись на приём</span></a>
+<a class="topbar-item" href="obrashcheniya.html" aria-label="Электронные обращения"><svg class="icon" aria-hidden="true"><use href="#i-document"></use></svg><span>Обращения</span></a>
+
+<button class="topbar-item a11y-btn" type="button" data-a11y aria-pressed="false" aria-label="Версия для слабовидящих"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg><span class="a11y-label">Версия для слабовидящих</span></button>
+</div></div></div>
+<header class="site-header" id="siteHeader"><div class="container header-inner">
+<a class="brand" href="index.html" aria-label="ГОККВД — на главную">
+<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="currentColor"/><path d="M24 14v20M14 24h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="37" cy="11" r="4" fill="var(--accent)"/></svg></span>
+<span class="brand-text"><span class="brand-title brand-title-full">Гродненский областной клинический кожно-венерологический диспансер</span><span class="brand-title brand-title-short">Кожно-венерологический диспансер</span><span class="brand-sub">ГУЗ «ГОККВД» · Гродно</span></span>
+</a>
+<nav class="main-nav" aria-label="Основная навигация"><ul class="nav-list"><li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li><li class="nav-item"><a class="nav-link" href="novosti.html">Новости</a></li><li class="nav-item"><a class="nav-link" href="dokumenty.html">Документы</a></li><li class="nav-item"><a class="nav-link" href="uslugi.html">Услуги и цены</a></li><li class="nav-item"><a class="nav-link" href="pacientam.html">Пациентам</a></li><li class="nav-item"><a class="nav-link" href="o-centre.html">О центре</a></li><li class="nav-item"><a class="nav-link" href="kontakty.html">Контакты</a></li></ul></nav>
+<div class="header-actions">
+<a class="header-phone" href="tel:+375152550902"><span class="header-phone-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span><span class="header-phone-text"><small>Регистратура</small>8 (0152) 55-09-02</span></a>
+<a class="btn btn-accent btn-sm header-cta" href="zapis.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><span class="cta-text">Записаться</span></a>
+<button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+</div></div></header>
+<div class="mobile-menu" id="mobileMenu" hidden>
+<div class="mobile-top"><a class="brand" href="index.html" aria-label="ГОККВД — на главную">
+<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="currentColor"/><path d="M24 14v20M14 24h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="37" cy="11" r="4" fill="var(--accent)"/></svg></span>
+<span class="brand-text"><span class="brand-title brand-title-full">Гродненский областной клинический кожно-венерологический диспансер</span><span class="brand-title brand-title-short">Кожно-венерологический диспансер</span><span class="brand-sub">ГУЗ «ГОККВД» · Гродно</span></span>
+</a><button class="icon-btn mobile-close" type="button" data-close-mobile aria-label="Закрыть меню"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+<div class="mobile-body"><nav aria-label="Мобильная навигация"><div class="mobile-nav"><a href="index.html">Главная</a><a href="novosti.html">Новости</a><a href="dokumenty.html">Документы</a><a href="uslugi.html">Услуги и цены</a><a href="pacientam.html">Пациентам</a><a href="o-centre.html">О центре</a><a href="kontakty.html">Контакты</a><a href="zapis.html">Запись на приём</a><a href="obrashcheniya.html">Электронные обращения</a></div></nav>
+<div class="mobile-contact"><p class="mobile-label">Регистратура</p><a class="mobile-phone" href="tel:+375152550902">8 (0152) 55-09-02</a><p class="muted" style="font-size:.8rem">Пн–Пт 08:00–19:00 · приём звонков</p>
+<a class="btn btn-accent btn-block" href="zapis.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Записаться на приём</a>
+<button class="mobile-a11y" type="button" data-a11y aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>Версия для слабовидящих</button></div></div></div>
+
+<main id="main">
+
+<div class="staff-shell" id="adminRoot">
+<aside class="staff-sidebar">
+<h2>Панель Главного Администратора</h2>
+<div class="staff-user"><strong id="staffName">Загрузка…</strong><span id="staffRole"></span></div>
+<nav class="staff-nav" aria-label="Разделы панели">
+<button type="button" data-staff-nav="overview" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-activity"></use></svg>Обзор</button>
+<button type="button" data-staff-nav="appeals"><svg class="icon" aria-hidden="true"><use href="#i-document"></use></svg>Обращения</button>
+<button type="button" data-staff-nav="news"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Новости</button>
+<button type="button" data-staff-nav="prices"><svg class="icon" aria-hidden="true"><use href="#i-wallet"></use></svg>Прейскурант</button>
+<button type="button" data-staff-nav="doctors"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>Врачи</button>
+<button type="button" data-staff-nav="documents"><svg class="icon" aria-hidden="true"><use href="#i-document"></use></svg>Документы</button>
+<button type="button" data-staff-nav="users"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>Пользователи</button>
+<button type="button" data-staff-nav="audit"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Аудит</button>
+<button type="button" data-staff-nav="profile"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>Профиль</button>
+<button type="button" data-staff-nav="settings"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>Настройки</button>
+</nav>
+<p class="mt-20" style="padding:0 8px"><a href="index.html" style="color:rgba(255,255,255,.7);font-size:.78rem">← Вернуться на сайт</a></p>
+</aside>
+
+<div class="staff-main">
+<div class="staff-head"><div><h1 id="staffTitle">Обзор</h1><p id="staffSubtitle">Сводка по обращениям и материалам сайта.</p></div></div>
+<div class="form-message" id="staffError" hidden></div>
+
+<section class="staff-section is-active" data-staff-section="overview">
+<div class="stat-cards">
+<div class="stat-card accent" data-stat-perm="appeals"><strong id="statAppeals">—</strong><span>Новых обращений</span></div>
+<div class="stat-card" data-stat-perm="users"><strong id="statUsers">—</strong><span>Администраторов</span></div>
+<div class="stat-card" data-stat-perm="news"><strong id="statNews">—</strong><span>Новостей</span></div>
+</div>
+<div class="staff-card" data-overview-perm="appeals"><h2>Последние обращения</h2><div class="timeline" id="overviewAppeals"><p class="muted">Загрузка…</p></div></div>
+</section>
+
+<section class="staff-section" data-staff-section="appeals">
+<div class="staff-toolbar"><div class="row-between"><div><label for="appealStatusFilter" class="required-note">Статус</label> <select id="appealStatusFilter"><option value="">Все</option><option value="new">Новые</option><option value="in_progress">В работе</option><option value="answered">Отвеченные</option><option value="rejected">Отклонённые</option></select></div><div class="row-between"><span id="appealCount" class="muted"></span><button class="btn btn-ghost btn-sm" type="button" id="appealRefresh">Обновить</button></div></div></div>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>№ / дата</th><th>Заявитель</th><th>Тема</th><th>Статус</th><th></th></tr></thead><tbody id="appealTableBody"></tbody></table></div>
+</section>
+
+<section class="staff-section" data-staff-section="news">
+<div class="editor-grid">
+<div class="staff-card"><div class="row-between"><h2>Публикации</h2><button class="btn btn-primary btn-sm" type="button" id="newsNew">Новая</button></div><div class="editor-list mt-14" id="newsList"></div></div>
+<form class="staff-card" id="newsForm" novalidate>
+<h2 id="newsFormTitle">Новая новость</h2>
+<input type="hidden" id="newsFormId">
+<div class="form-grid">
+<div class="field full"><label for="newsTitle">Заголовок</label><input id="newsTitle" required></div>
+<div class="field"><label for="newsCategory">Категория</label><input id="newsCategory"></div>
+<div class="field"><label for="newsPublished">Дата публикации</label><input type="date" id="newsPublished"></div>
+<div class="field full"><label for="newsExcerpt">Анонс</label><textarea id="newsExcerpt"></textarea></div>
+<div class="field full"><label for="newsBody">Текст</label><textarea id="newsBody" style="min-height:160px"></textarea></div>
+<div class="field"><label for="newsImage">Изображение (путь или URL)</label><input id="newsImage"></div>
+<div class="field"><label for="newsStatus">Статус</label><select id="newsStatus"><option value="draft">Черновик</option><option value="published" selected>Опубликовано</option><option value="archived">Архив</option></select></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сохранить</button><button class="btn btn-ghost" type="button" id="newsDelete" disabled>Удалить</button><button class="btn btn-ghost" type="button" id="newsArchive" disabled>В архив</button></div>
+<div class="form-message" id="newsMessage" hidden></div>
+</form>
+</div>
+</section>
+
+<section class="staff-section" data-staff-section="prices">
+<div class="editor-grid">
+<div class="staff-card"><div class="row-between"><h2>Позиции</h2><button class="btn btn-primary btn-sm" type="button" id="priceNew">Новая</button></div><div class="editor-list mt-14" id="priceList"></div></div>
+<form class="staff-card" id="priceForm" novalidate>
+<h2 id="priceFormTitle">Новая услуга</h2>
+<input type="hidden" id="priceFormId">
+<div class="form-grid">
+<div class="field"><label for="priceCode">Код</label><input id="priceCode"></div>
+<div class="field"><label for="priceCategory">Категория</label><input id="priceCategory"></div>
+<div class="field full"><label for="priceName">Наименование</label><input id="priceName" required></div>
+<div class="field"><label for="priceValue">Цена</label><input id="priceValue"></div>
+<div class="field"><label for="priceMaterials">Материалы</label><input id="priceMaterials"></div>
+<div class="field"><label for="priceTotal">Итого</label><input id="priceTotal"></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сохранить</button><button class="btn btn-ghost" type="button" id="priceDelete" disabled>Удалить</button></div>
+<div class="form-message" id="priceMessage" hidden></div>
+</form>
+</div>
+</section>
+
+<section class="staff-section" data-staff-section="doctors">
+<div class="editor-grid">
+<div class="staff-card"><div class="row-between"><h2>Специалисты</h2><button class="btn btn-primary btn-sm" type="button" id="doctorNew">Новый</button></div><div class="editor-list mt-14" id="doctorList"></div></div>
+<form class="staff-card" id="doctorForm" novalidate>
+<h2 id="doctorFormTitle">Новый специалист</h2>
+<input type="hidden" id="doctorFormId">
+<div class="form-grid">
+<div class="field full"><label for="doctorName">ФИО</label><input id="doctorName" required></div>
+<div class="field"><label for="doctorSpecialty">Специальность</label><input id="doctorSpecialty" required></div>
+<div class="field"><label for="doctorDepartment">Подразделение</label><input id="doctorDepartment" required></div>
+<div class="field"><label for="doctorRoom">Кабинет</label><input id="doctorRoom"></div>
+<div class="field"><label for="doctorPhoto">Фото (путь)</label><input id="doctorPhoto"></div>
+<div class="field full"><label class="checkline"><input type="checkbox" id="doctorActive" checked><span>Показывать специалиста на сайте</span></label></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сохранить</button><button class="btn btn-ghost" type="button" id="doctorDelete" disabled>Скрыть</button></div>
+<div class="form-message" id="doctorMessage" hidden></div>
+</form>
+</div>
+</section>
+
+<section class="staff-section" data-staff-section="documents">
+<div class="editor-grid">
+<div class="staff-card"><div class="row-between"><h2>Документы</h2><button class="btn btn-primary btn-sm" type="button" id="docNew">Новый</button></div><div class="editor-list mt-14" id="docList"></div></div>
+<form class="staff-card" id="docForm" novalidate>
+<h2 id="docFormTitle">Новый документ</h2>
+<input type="hidden" id="docFormId">
+<div class="form-grid">
+<div class="field full"><label for="docTitle">Название</label><input id="docTitle" required></div>
+<div class="field"><label for="docCategory">Категория</label><input id="docCategory"></div>
+<div class="field"><label for="docYear">Год</label><input id="docYear"></div>
+<div class="field full"><label for="docUrl">Ссылка на файл</label><input id="docUrl" placeholder="assets/files/..."></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сохранить</button><button class="btn btn-ghost" type="button" id="docDelete" disabled>Удалить</button></div>
+<div class="form-message" id="docMessage" hidden></div>
+</form>
+</div>
+</section>
+
+<section class="staff-section" data-staff-section="users">
+<div class="staff-toolbar"><button class="btn btn-primary btn-sm" type="button" id="userCreate">Добавить администратора</button></div>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Пользователь</th><th>Роль</th><th>Статус</th><th>Последний вход</th><th></th></tr></thead><tbody id="usersTableBody"></tbody></table></div>
+</section>
+
+<section class="staff-section" data-staff-section="audit">
+<div class="staff-toolbar"><div class="row-between"><label for="auditLimit" class="required-note">Показать</label><select id="auditLimit"><option value="50">50</option><option value="100" selected>100</option><option value="200">200</option><option value="500">500</option></select></div></div>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Дата</th><th>Пользователь</th><th>Действие</th><th>Объект</th><th>Детали</th><th>IP</th></tr></thead><tbody id="auditTableBody"></tbody></table></div>
+</section>
+
+<section class="staff-section" data-staff-section="profile">
+<div class="editor-grid">
+<form class="staff-card" id="profileEmailForm" novalidate>
+<h2>E-mail для входа</h2>
+<p class="muted mt-8">Текущий адрес: <strong id="profileCurrentEmail">—</strong></p>
+<div class="form-grid mt-14">
+<div class="field full"><label for="profileEmail">Новый e-mail</label><input id="profileEmail" type="email" autocomplete="email" required></div>
+<div class="field full"><label for="profileEmailPassword">Текущий пароль</label><input id="profileEmailPassword" type="password" autocomplete="current-password" required></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Изменить e-mail</button></div>
+<div class="form-message" id="profileEmailMessage" hidden></div>
+</form>
+<form class="staff-card" id="profilePasswordForm" novalidate>
+<h2>Смена пароля</h2>
+<p class="muted mt-8">После смены пароля остальные сеансы будут завершены, текущий останется активным.</p>
+<div class="form-grid mt-14">
+<div class="field full"><label for="profileCurrentPassword">Текущий пароль</label><input id="profileCurrentPassword" type="password" autocomplete="current-password" required></div>
+<div class="field"><label for="profileNewPassword">Новый пароль</label><input id="profileNewPassword" type="password" autocomplete="new-password" minlength="8" required></div>
+<div class="field"><label for="profileConfirmPassword">Повторите новый</label><input id="profileConfirmPassword" type="password" autocomplete="new-password" minlength="8" required></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сменить пароль</button></div>
+<div class="form-message" id="profilePasswordMessage" hidden></div>
+</form>
+</div>
+</section>
+
+<section class="staff-section" data-staff-section="settings">
+<form class="staff-card" id="settingsForm" novalidate>
+<h2>Параметры сайта</h2>
+<div class="form-grid">
+<div class="field full"><label>Полное наименование</label><input data-setting-key="site_name"></div>
+<div class="field"><label>Краткое наименование</label><input data-setting-key="site_short"></div>
+<div class="field"><label>E-mail</label><input data-setting-key="email"></div>
+<div class="field"><label>Адрес поликлиники</label><input data-setting-key="address_main"></div>
+<div class="field"><label>Адрес стационара</label><input data-setting-key="address_stationary"></div>
+<div class="field"><label>Телефон регистратуры</label><input data-setting-key="phone_registry"></div>
+<div class="field"><label>Телефон горячей линии</label><input data-setting-key="phone_hotline"></div>
+<div class="field full"><label>Режим работы</label><input data-setting-key="work_hours"></div>
+<div class="field full"><label>Объявление на сайте</label><textarea data-setting-key="site_notice"></textarea></div>
+<div class="field"><label>Баннеры (1/0)</label><input data-setting-key="banners_enabled"></div>
+<div class="field full"><label>Ссылка на Talon.by</label><input data-setting-key="talon_url"></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">Сохранить настройки</button></div>
+</form>
+</section>
+</div>
+</div>
+
+</main>
+
+<script src="assets/js/site.js?v=20261209-3"></script>
+<script src="assets/js/api.js?v=20261209-3"></script>
+<script src="assets/js/portal.js?v=20261209-3"></script>
+<script src="assets/js/admin.js?v=20261209-3"></script>
+</body>
+</html>

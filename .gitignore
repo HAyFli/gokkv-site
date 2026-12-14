@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+uploads/*
+!uploads/.gitkeep
+data/*.db-wal
+data/*.db-shm
+_backup_mvp/
+_work/
