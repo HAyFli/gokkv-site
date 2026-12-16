@@ -217,9 +217,6 @@
 .auth-tabs{display:flex;gap:4px;padding:4px;margin-bottom:20px;border-radius:10px;background:var(--surface-2)}
 .auth-tabs button{flex:1;min-height:38px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:.82rem;font-weight:700;cursor:pointer}
 .auth-tabs button[aria-selected="true"]{background:var(--surface);color:var(--brand-dark);box-shadow:var(--shadow-sm)}
-.demo-access{margin-top:18px;padding:12px 14px;border:1px dashed var(--line-strong);border-radius:10px;background:rgba(255,255,255,.6);font-size:.72rem;line-height:1.55;color:var(--muted)}
-.demo-access strong{display:block;color:var(--ink-soft);margin-bottom:4px}
-.demo-access code{font-family:ui-monospace,Consolas,monospace;font-size:.72rem;background:var(--surface-2);padding:1px 4px;border-radius:4px;color:var(--brand-dark)}
 
 /* ---------- Панель сотрудника ---------- */
 .staff-shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:calc(100vh - 180px);border-top:1px solid var(--line)}

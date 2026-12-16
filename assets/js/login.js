@@ -33,15 +33,6 @@
     location.href = next || "admin.html";
   }
 
-  /* ---------- демонстрационный доступ ---------- */
-  $$("[data-demo-email]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var email = $("#loginEmail");
-      var password = $("#loginPassword");
-      if (email) email.value = button.getAttribute("data-demo-email");
-      if (password) password.value = button.getAttribute("data-demo-password");
-      if (email) email.focus();
-    });
   });
 
   /* ---------- вход ---------- */
