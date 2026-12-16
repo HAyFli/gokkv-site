@@ -214,6 +214,8 @@
 .auth-card{padding:clamp(22px,3.5vw,32px);border:1px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
 .auth-card h2{font-size:1.35rem;margin-bottom:4px}
 .auth-card > p{font-size:.82rem;color:var(--muted);margin-bottom:18px}
+.auth-card .portal-form .form-actions{margin-top:20px;margin-bottom:0}
+.auth-card .portal-form .form-message[hidden]{display:none;margin:0}
 .auth-tabs{display:flex;gap:4px;padding:4px;margin-bottom:20px;border-radius:10px;background:var(--surface-2)}
 .auth-tabs button{flex:1;min-height:38px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:.82rem;font-weight:700;cursor:pointer}
 .auth-tabs button[aria-selected="true"]{background:var(--surface);color:var(--brand-dark);box-shadow:var(--shadow-sm)}
