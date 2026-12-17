@@ -1,4 +1,4 @@
-/* ГОККВД — служебный вход Главного Администратора. */
+/* Логин — вход для Главного Администратора. */
 (function () {
   "use strict";
 
@@ -6,9 +6,6 @@
   if (!api) return;
 
   var $ = function (selector, context) { return (context || document).querySelector(selector); };
-  var $$ = function (selector, context) {
-    return Array.prototype.slice.call((context || document).querySelectorAll(selector));
-  };
 
   function message(node, text, type) {
     if (!node) return;
@@ -33,9 +30,7 @@
     location.href = next || "admin.html";
   }
 
-  });
-
-  /* ---------- вход ---------- */
+  /* ---------- Вход ---------- */
   var loginForm = $("#loginForm");
   if (loginForm) {
     loginForm.addEventListener("submit", function (event) {
@@ -44,25 +39,25 @@
       var button = loginForm.querySelector('button[type="submit"]');
       clearMessage(node);
       button.disabled = true;
-      button.textContent = "Проверяем…";
+      button.textContent = "Входим...";
       api.login($("#loginEmail").value.trim(), $("#loginPassword").value)
         .then(function (data) {
           if (!data.user || data.user.role !== "admin") {
             throw new Error("Доступ разрешён только Главному Администратору.");
           }
-          message(node, "Вход выполнен. Открываем панель администратора…", "ok");
+          message(node, "Вход выполнен. Открываем панель администратора...", "ok");
           if (window.GOKKV_PORTAL) window.GOKKV_PORTAL.toast("Добро пожаловать, " + (data.user.full_name || data.user.email));
           setTimeout(function () { redirectAfterAuth(); }, 450);
         })
         .catch(function (error) {
-          message(node, error.message, "err");
+          message(node, error.message || "Не удалось войти.", "err");
           button.disabled = false;
           button.textContent = "Войти";
         });
     });
   }
 
-  /* ---------- если администратор уже вошёл ---------- */
+  /* ---------- Если администратор уже вошёл ---------- */
   document.addEventListener("gokkv:auth", function (event) {
     var user = event.detail && event.detail.user;
     var box = $("#authSession");
